@@ -582,3 +582,10 @@ em, i, cite, address { font-style: normal; }
 @media (min-width: 960px) { #enfoque .two { align-items: start; } }
 .bio-grid .sign a { color: var(--negro); text-decoration: none; border-bottom: 2px solid var(--amarillo); padding-bottom: 2px; }
 #enfoque .statement { margin-bottom: 0; }
+/* Franja "Hablamos el idioma...": una sola línea de texto, estilo cuerpo,
+   para que no compita con el titular de la sección siguiente */
+.edge, .edge:is(*) { display: block; margin-top: 48px; padding-top: 24px; }
+.edge p { display: inline; }
+.edge-main { font-family: var(--body); font-size: 17px; font-weight: 600; letter-spacing: 0; line-height: 1.5; color: var(--negro); }
+.edge-sub { font-size: 17px; line-height: 1.5; color: var(--gris-humo); }
+#enfoque { padding-top: 56px; }
