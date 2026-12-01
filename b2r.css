@@ -576,3 +576,9 @@ section { padding: 88px 0; }
 em, i, cite, address { font-style: normal; }
 /* Micro-etiquetas en minúscula: un poco más grandes para que se lean */
 .fw-row-lbl, .fw-content-lbl, .fw-result span, .fw-bridge span, .alt-title, .foot-label, .logos-title { font-size: 14px; }
+/* El problema: sin hueco tras quitar la etiqueta */
+#enfoque { padding-top: 24px; }
+.hero { padding-bottom: 48px; }
+@media (min-width: 960px) { #enfoque .two { align-items: start; } }
+.bio-grid .sign a { color: var(--negro); text-decoration: none; border-bottom: 2px solid var(--amarillo); padding-bottom: 2px; }
+#enfoque .statement { margin-bottom: 0; }
