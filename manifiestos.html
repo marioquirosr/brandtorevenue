@@ -21,7 +21,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://www.brandtorevenue.agency/images/og/manifiestos.png">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;600;700&family=Poppins:wght@300;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
     <style>
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -127,8 +127,8 @@
             font-family: var(--ff-d);
             font-size: 11px;
             font-weight: 700;
-            letter-spacing: 0.3em;
-            text-transform: uppercase;
+            letter-spacing: 0;
+            text-transform: none;
             color: var(--morado-light);
             margin-bottom: 24px;
             display: flex;
@@ -153,7 +153,7 @@
         .hero-subtitle {
             font-family: var(--ff-d);
             font-size: clamp(17px, 2.2vw, 21px);
-            font-weight: 300;
+            font-weight: 400;
             color: var(--morado-light);
             line-height: 1.6;
             max-width: 760px;
@@ -224,8 +224,8 @@
             font-family: var(--ff-d);
             font-size: 10px;
             font-weight: 700;
-            letter-spacing: 0.22em;
-            text-transform: uppercase;
+            letter-spacing: 0;
+            text-transform: none;
             color: var(--morado);
             margin-bottom: 18px;
         }
@@ -314,8 +314,8 @@
             font-family: var(--ff-d);
             font-size: 10px;
             font-weight: 700;
-            letter-spacing: 0.2em;
-            text-transform: uppercase;
+            letter-spacing: 0;
+            text-transform: none;
             color: var(--morado-light);
             margin-bottom: 8px;
         }
@@ -388,11 +388,12 @@
             .footer-contacts { display: flex; flex-direction: column; gap: 16px; }
             .footer-bottom { flex-direction: column; }
         }
+        .card-cat { flex-basis: 100%; color: var(--morado); font-weight: 600; }
     </style>
 <link rel="canonical" href="https://www.brandtorevenue.agency/manifiestos.html">
 <script src="config.js?v=1"></script>
 <script src="b2r.js?v=3" defer></script>
-<link rel="stylesheet" href="b2r-shell.css?v=1">
+<link rel="stylesheet" href="b2r-shell.css?v=2">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -591,10 +592,10 @@
         <div class="reports-grid">
 
             <a href="B2R_Manifiesto_ChinoEsquina.html" class="card">
-                <div class="card-eyebrow">Caso de negocio · Panamá</div>
                 <h2 class="card-title">El chino de la esquina: un caso de distribución a media cuadra</h2>
                 <p class="card-desc">Por qué el minisúper de barrio cobra más que el súper y aun así se queda con la compra diaria del barrio.</p>
                 <div class="card-meta">
+                    <span class="card-cat">Caso de negocio · Panamá</span>
                     <span>7 minutos de lectura</span>
                     <span class="dot">·</span>
                     <span>Eje: Canal → Revenue</span>
@@ -606,10 +607,10 @@
             </a>
 
             <a href="B2R_Manifiesto_RanaDorada.html" class="card">
-                <div class="card-eyebrow">Caso de marca · Panamá</div>
                 <h2 class="card-title">La Rana Dorada: cómo una marca sostiene el precio de una cerveza artesanal</h2>
                 <p class="card-desc">Origen, crecimiento y modelo de negocio de la cervecería artesanal líder de Panamá, leídos desde Brand to Revenue.</p>
                 <div class="card-meta">
+                    <span class="card-cat">Caso de marca · Panamá</span>
                     <span>8 minutos de lectura</span>
                     <span class="dot">·</span>
                     <span>Eje: Marca → Precio</span>
@@ -621,10 +622,10 @@
             </a>
 
             <a href="B2R_Manifiesto_LTV_CAC.html" class="card">
-                <div class="card-eyebrow">Unit Economics · 4/4 · LTV:CAC</div>
                 <h2 class="card-title">Tus mejores clientes están pagando la cuenta de los que se van</h2>
                 <p class="card-desc">Por qué un LTV:CAC de casi 4:1 puede convivir con una caja vacía, y qué tiene que ver la marca con eso.</p>
                 <div class="card-meta">
+                    <span class="card-cat">Unit Economics · 4/4 · LTV:CAC</span>
                     <span>3 minutos de lectura</span>
                     <span class="dot">·</span>
                     <span>Eje: Mezcla → Caja</span>
@@ -636,10 +637,10 @@
             </a>
 
             <a href="B2R_Manifiesto_CACPayback.html" class="card">
-                <div class="card-eyebrow">Unit Economics · 3/4 · Payback</div>
                 <h2 class="card-title">CAC Payback Period: el indicador que transforma el presupuesto comercial en caja operativa</h2>
                 <p class="card-desc">La métrica puente entre CAC y LTV: cómo la marca acelera la velocidad a la que la empresa recupera su capital.</p>
                 <div class="card-meta">
+                    <span class="card-cat">Unit Economics · 3/4 · Payback</span>
                     <span>4 minutos de lectura</span>
                     <span class="dot">·</span>
                     <span>Eje: Marca → Caja</span>
@@ -651,10 +652,10 @@
             </a>
 
             <a href="B2R_Manifiesto_LTV.html" class="card">
-                <div class="card-eyebrow">Unit Economics · 2/4 · LTV</div>
                 <h2 class="card-title">Por qué la lealtad no se compra con retargeting y cómo la marca maximiza el LTV</h2>
                 <p class="card-desc">Cómo el activo de marca convierte el Customer Lifetime Value en un motor de rentabilidad sostenible.</p>
                 <div class="card-meta">
+                    <span class="card-cat">Unit Economics · 2/4 · LTV</span>
                     <span>5 minutos de lectura</span>
                     <span class="dot">·</span>
                     <span>Eje: Marca → LTV</span>
@@ -666,10 +667,10 @@
             </a>
 
             <a href="B2R_Manifiesto_CAC.html" class="card">
-                <div class="card-eyebrow">Unit Economics · 1/4 · CAC</div>
                 <h2 class="card-title">Más allá del Performance: por qué optimizar anuncios no resolverá tu CAC</h2>
                 <p class="card-desc">Por qué el verdadero apalancamiento del costo de adquisición ocurre en el activo de marca, no en la pauta.</p>
                 <div class="card-meta">
+                    <span class="card-cat">Unit Economics · 1/4 · CAC</span>
                     <span>4 minutos de lectura</span>
                     <span class="dot">·</span>
                     <span>Eje: Marca → CAC</span>
@@ -681,10 +682,10 @@
             </a>
 
             <a href="B2R_Manifiesto_TresPilares.html" class="card">
-                <div class="card-eyebrow">Arquitectura Brand-to-Revenue</div>
                 <h2 class="card-title">Los tres pilares del marketing conectado a la rentabilidad</h2>
                 <p class="card-desc">Responsabilidad financiera, unit economics y trazabilidad: la arquitectura que convierte el marketing en infraestructura económica.</p>
                 <div class="card-meta">
+                    <span class="card-cat">Arquitectura Brand-to-Revenue</span>
                     <span>4 minutos de lectura</span>
                     <span class="dot">·</span>
                     <span>Eje: Marca → Rentabilidad</span>
@@ -696,10 +697,10 @@
             </a>
 
             <a href="B2R_Manifiesto_MarketingCFO.html" class="card">
-                <div class="card-eyebrow">Marketing y finanzas</div>
                 <h2 class="card-title">Cuando el marketing y el CFO hablan idiomas distintos</h2>
                 <p class="card-desc">¿Tu estrategia de marca está generando ingresos reales o solo ruido?</p>
                 <div class="card-meta">
+                    <span class="card-cat">Marketing y finanzas</span>
                     <span>3 minutos de lectura</span>
                     <span class="dot">·</span>
                     <span>Eje: Marca → P&amp;L</span>
@@ -715,10 +716,10 @@
 
 
             <a href="B2R_Informe_EconomiaAtencion.html" class="card">
-                <div class="card-eyebrow">Comportamiento del consumidor</div>
                 <h2 class="card-title">La Economía de la Atención</h2>
                 <p class="card-desc">Cómo evolucionó el consumidor y por qué hoy todos compiten por los mismos segundos.</p>
                 <div class="card-meta">
+                    <span class="card-cat">Comportamiento del consumidor</span>
                     <span>9 minutos de lectura</span>
                     <span class="dot">·</span>
                     <span>Eje: Atención → Confianza</span>
@@ -730,10 +731,10 @@
             </a>
 
             <a href="B2R_Marketing_Diagnosis_Panama_2026.html" class="card">
-                <div class="card-eyebrow">Mercado · Panamá 2026</div>
                 <h2 class="card-title">Diagnóstico de Marketing Panamá 2026</h2>
                 <p class="card-desc">Análisis de la transición global del marketing y su impacto en el mercado panameño.</p>
                 <div class="card-meta">
+                    <span class="card-cat">Mercado · Panamá 2026</span>
                     <span>12 minutos de lectura</span>
                     <span class="dot">·</span>
                     <span>Eje: Mercado → Estrategia</span>

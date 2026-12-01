@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="b2r.css?v=3">
+<link rel="stylesheet" href="b2r.css?v=10">
 <script>document.documentElement.classList.add("js");</script>
 <script src="config.js?v=1"></script>
 <script src="b2r.js?v=3" defer></script>
@@ -32,11 +32,12 @@
   .k-hero h1 em { display: block; }
   .k-hero .sub { font-size: clamp(17px, 2vw, 20px); color: var(--gris-humo); max-width: 31em; margin: 0; }
   .tagline { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
-  .chip { font-family: var(--display); font-weight: 600; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 7px 12px; border-radius: 999px; border: 1px solid var(--borde); color: var(--gris-humo); }
-  .chip.solid { background: var(--amarillo); border-color: var(--amarillo); color: var(--negro); }
+  .chip { font-family: var(--display); font-weight: 600; font-size: 12px; letter-spacing: 0; text-transform: none; padding: 0; border: 0; color: var(--gris-humo); }
+  .chip.solid { color: inherit; }
+  .chip + .chip::before { content: "·"; margin-right: 8px; opacity: .6; }
 
   .k-stats { display: grid; grid-template-columns: repeat(3, 1fr); background: var(--morado-abismo); color: #fff; border-radius: 28px; margin-top: 48px; overflow: hidden; position: relative; isolation: isolate; }
-  .k-stats::before { content: ""; position: absolute; width: 480px; height: 480px; right: -160px; top: -240px; border-radius: 50%; background: radial-gradient(circle, rgba(92,56,164,.9), rgba(46,28,82,0) 70%); z-index: -1; }
+  .k-stats::before { display: none; content: ""; position: absolute; width: 480px; height: 480px; right: -160px; top: -240px; border-radius: 50%; background: radial-gradient(circle, rgba(92,56,164,.9), rgba(46,28,82,0) 70%); z-index: -1; }
   .k-stat { padding: 28px 18px; border-right: 1px solid rgba(185,168,220,.18); }
   .k-stat:last-child { border-right: 0; }
   .k-stat b { display: block; font-family: var(--display); font-weight: 600; font-size: clamp(34px, 7vw, 84px); line-height: .9; letter-spacing: -0.055em; font-variant-numeric: tabular-nums; margin-bottom: 12px; }
@@ -50,13 +51,13 @@
   .barriers { display: grid; gap: 12px; margin-top: 8px; }
   .barrier { background: #fff; border: 1px solid var(--borde); border-radius: 20px; padding: 22px; display: grid; grid-template-columns: auto 1fr; gap: 16px; align-items: start; transition: transform .3s var(--ease), box-shadow .3s, border-color .3s; }
   .barrier:hover { transform: translateY(-3px); box-shadow: var(--shadow); border-color: var(--morado-niebla); }
-  .barrier .x { width: 36px; height: 36px; border-radius: 50%; background: var(--lila); display: inline-flex; align-items: center; justify-content: center; font-family: var(--display); font-weight: 600; color: var(--magenta-accion); font-size: 14px; }
+  .barrier .x { width: auto; height: auto; border-radius: 0; background: none; display: inline-flex; align-items: center; justify-content: center; font-family: var(--display); font-weight: 600; color: var(--magenta-accion); font-size: 14px; }
   .barrier h3 { font-size: 19px; letter-spacing: -0.02em; line-height: 1.25; margin: 4px 0 6px; }
   .barrier p { margin: 0; font-size: 15px; }
 
   .finding { background: var(--morado-abismo); color: #fff; border-radius: 28px; padding: 36px 24px; position: relative; }
   .finding::before { content: ""; position: absolute; top: 28px; left: 24px; width: 12px; height: 12px; background: var(--amarillo); }
-  .finding small { display: block; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--morado-niebla); margin: 22px 0 14px; }
+  .finding small { display: block; font-size: 12px; font-weight: 700; letter-spacing: 0; text-transform: none; color: var(--morado-niebla); margin: 22px 0 14px; }
   .finding p { font-family: var(--display); font-weight: 500; font-size: clamp(22px, 3.4vw, 36px); line-height: 1.22; letter-spacing: -0.03em; color: #fff; margin: 0; max-width: 24ch; }
   .finding p em { font-style: normal; color: var(--amarillo); }
 
@@ -67,7 +68,7 @@
   .pivot.is-after .toggle .knob { transform: translateX(100%); }
   .p-row { display: grid; grid-template-columns: 1fr; gap: 4px; border-top: 1px solid var(--borde); padding: 16px 0; min-height: 86px; align-content: center; }
   .p-row:last-child { border-bottom: 1px solid var(--borde); }
-  .p-row small { font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--gris-humo); }
+  .p-row small { font-size: 12px; font-weight: 700; letter-spacing: 0; text-transform: none; color: var(--gris-humo); }
   .p-row b { font-family: var(--display); font-weight: 600; font-size: clamp(19px, 2.4vw, 24px); letter-spacing: -0.02em; line-height: 1.3; transition: color .3s; }
   .pivot.is-after .p-row b { color: var(--morado); }
   .pivot:not(.is-after) .p-row b { color: var(--gris-humo); text-decoration: line-through; text-decoration-color: var(--morado-niebla); text-decoration-thickness: 2px; }
@@ -95,7 +96,7 @@
 
   .layers { display: grid; gap: 12px; margin-top: 8px; }
   .layer { border-radius: 20px; padding: 22px; border: 1px solid var(--borde); background: #fff; }
-  .layer em { display: inline-block; font-style: normal; font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; padding: 5px 10px; border-radius: 999px; margin-bottom: 12px; }
+  .layer em { display: inline-block; font-style: normal; font-size: 11px; font-weight: 700; letter-spacing: 0; text-transform: none; padding: 5px 10px; border-radius: 999px; margin-bottom: 12px; }
   .layer.ok { border-color: var(--morado); }
   .layer.ok em { background: var(--morado); color: #fff; }
   .layer.mid em { background: var(--amarillo); color: var(--negro); }
@@ -104,7 +105,7 @@
   .layer b { display: block; font-family: var(--display); font-weight: 600; font-size: 20px; letter-spacing: -0.02em; margin-bottom: 6px; }
   .layer p { margin: 0; font-size: 15px; color: var(--gris-humo); line-height: 1.5; }
   .principle { background: var(--morado-abismo); color: #fff; border-radius: 20px; padding: 24px; }
-  .principle b { display: block; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--amarillo); margin-bottom: 8px; }
+  .principle b { display: block; font-size: 12px; font-weight: 700; letter-spacing: 0; text-transform: none; color: var(--amarillo); margin-bottom: 8px; }
   .chapter .principle p { margin: 0; font-family: var(--display); font-weight: 500; font-size: clamp(18px, 2.4vw, 22px); line-height: 1.4; letter-spacing: -0.01em; color: #fff; max-width: 40em; }
   @media (min-width: 720px) { .layers { grid-template-columns: repeat(2, 1fr); } .principle { padding: 28px 32px; } }
   @media (min-width: 960px) { .layers { grid-template-columns: repeat(4, 1fr); } }
@@ -178,7 +179,6 @@
   <!-- 01 DESAFÍO -->
   <section class="soft" aria-labelledby="d-title">
     <div class="wrap chapter">
-      <span class="n">01 · El desafío</span>
       <h2 class="h2 reveal" id="d-title">Un buen proyecto, rumbo al <em>mercado equivocado.</em></h2>
       <p class="reveal">En Panamá, el café robusta se ha tratado como commodity: el del termo, la oficina y el consumo masivo. Roberto Del Rosario, fundador de Cucuá, llegó con esa visión: vender un robusta tradicional para el mercado masivo. Esa ruta tenía 3 barreras.</p>
       <div class="barriers">
@@ -193,7 +193,6 @@
   <section aria-labelledby="i-title">
     <div class="wrap chapter split">
       <div class="lead-col">
-        <span class="n">02 · El insight</span>
         <h2 class="h2 reveal" id="i-title" style="margin-top:18px">Validar antes de ejecutar <em>cambió todo.</em></h2>
         <p class="reveal">En lugar de producir el commodity proyectado, congelamos la ejecución y salimos a escuchar: tostadores, baristas de alta gama y dueños de cafeterías de especialidad.</p>
         <p class="reveal">El hallazgo llegó <strong>antes de invertir un solo dólar en ejecución.</strong></p>
@@ -226,7 +225,6 @@
   <!-- 03 MARCA -->
   <section class="soft" aria-labelledby="m-title">
     <div class="wrap chapter">
-      <span class="n">03 · La marca</span>
       <h2 class="h2 reveal" id="m-title">Identidad y educación como <em>argumento de venta.</em></h2>
       <p class="reveal">Con el modelo redefinido, la estrategia se ancló en un valor innegociable: la identidad penonomeña de Coclé. La herencia cultural pasó a ser el principal activo de diferenciación comercial.</p>
       <p class="word reveal" aria-label="Cucuá"><span>C</span><span>u</span><span>c</span><span>u</span><span>á</span></p>
@@ -242,7 +240,6 @@
   <!-- 04 RESULTADOS -->
   <section aria-labelledby="r-title">
     <div class="wrap chapter">
-      <span class="n">04 · Resultados</span>
       <h2 class="h2 reveal" id="r-title">Lo que cambió <em>en el negocio.</em></h2>
       <div class="results">
         <div class="result reveal"><b>$9.99</b><h3>El doble por unidad</h3><p>El plan era vender a $5. Con el producto de especialidad y la educación sobre su origen, Cucuá vende a $9.99: $4.99 más por unidad que se quedan en el negocio.</p></div>
@@ -255,7 +252,6 @@
   <!-- 05 LECTURA B2R -->
   <section class="soft" aria-labelledby="l-title">
     <div class="wrap chapter">
-      <span class="n">05 · Lectura B2R</span>
       <h2 class="h2 reveal" id="l-title">Dónde está el caso <em>en el sistema.</em></h2>
       <p class="reveal">El orden importó tanto como las decisiones: primero la señal, después la marca y solo entonces la escala.</p>
       <div class="layers">

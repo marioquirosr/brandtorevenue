@@ -31,7 +31,7 @@
     <meta name="twitter:title" content="Diagnóstico de Marketing Panamá 2026 | Brand to Revenue">
     <meta name="twitter:description" content="Tendencias globales del marketing y los rezagos estructurales del mercado panameño en 2026. Un informe de mercado de Mario Quirós R., Brand to Revenue.">
     <meta name="twitter:image" content="https://www.brandtorevenue.agency/images/og/diagnostico-panama-2026.png">
-    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;600;700&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <style>
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -123,8 +123,8 @@
             font-family: var(--ff-d);
             font-size: 11px;
             font-weight: 700;
-            letter-spacing: 0.3em;
-            text-transform: uppercase;
+            letter-spacing: 0;
+            text-transform: none;
             color: var(--morado-light);
             margin-bottom: 28px;
             display: flex;
@@ -163,8 +163,8 @@
             font-family: var(--ff-d);
             font-size: 10px;
             font-weight: 700;
-            letter-spacing: 0.18em;
-            text-transform: uppercase;
+            letter-spacing: 0;
+            text-transform: none;
             color: var(--gris-niebla);
             margin-bottom: 6px;
         }
@@ -180,8 +180,8 @@
             font-family: var(--ff-d);
             font-size: 10px;
             font-weight: 700;
-            letter-spacing: 0.25em;
-            text-transform: uppercase;
+            letter-spacing: 0;
+            text-transform: none;
             color: var(--morado);
             margin-bottom: 14px;
         }
@@ -204,7 +204,7 @@
         }
         .section-body:last-child { margin-bottom: 0; }
         .section-body strong { color: var(--negro); font-weight: 700; }
-        .section-body em { font-style: italic; color: var(--morado); }
+        .section-body em { font-style: normal; color: var(--morado); }
         .section-body .critical { color: var(--magenta); font-weight: 700; }
 
         .lead { font-size: 19px; line-height: 1.7; color: var(--negro); }
@@ -225,7 +225,7 @@
         .b2r-list { list-style: none; display: grid; gap: 2px; margin: 22px 0; }
         .b2r-list li {
             background: var(--lila);
-            border-left: 3px solid var(--morado);
+            border-left: 1px solid var(--borde);
             padding: 14px 20px;
             font-size: 15px;
             line-height: 1.65;
@@ -247,23 +247,23 @@
         /* CALLOUT */
         .callout {
             background: var(--lila);
-            border-left: 4px solid var(--morado);
+            border-left: 1px solid var(--borde);
             padding: 26px 32px;
             margin: 32px 0;
         }
         .callout-text { font-size: 16px; color: var(--negro); line-height: 1.65; }
         .callout-text strong { font-family: var(--ff-d); font-weight: 600; color: var(--morado); }
-        .callout--action { border-left-color: var(--magenta); }
+        .callout--action { }
         .callout--action .callout-text strong { color: var(--magenta); }
 
         /* STAT BOXES */
         .stat-row { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin: 28px 0; }
         .stat-box {
             background: var(--lila);
-            border-left: 4px solid var(--morado);
+            border-left: 1px solid var(--borde);
             padding: 26px 28px;
         }
-        .stat-box.critical { border-left-color: var(--magenta); }
+        .stat-box.critical { }
         .stat-num {
             font-family: var(--ff-d);
             font-size: 42px;
@@ -297,8 +297,8 @@
             text-align: left;
             font-size: 11.5px;
             font-weight: 700;
-            letter-spacing: 0.06em;
-            text-transform: uppercase;
+            letter-spacing: 0;
+            text-transform: none;
             padding: 15px 18px;
             vertical-align: top;
         }
@@ -326,8 +326,8 @@
             font-family: var(--ff-d);
             font-size: 11px;
             font-weight: 700;
-            letter-spacing: 0.25em;
-            text-transform: uppercase;
+            letter-spacing: 0;
+            text-transform: none;
             color: var(--morado-light);
             margin-bottom: 24px;
         }
@@ -344,15 +344,15 @@
             font-family: var(--ff-d);
             font-size: 13px;
             font-weight: 700;
-            letter-spacing: 0.04em;
-            text-transform: uppercase;
+            letter-spacing: 0;
+            text-transform: none;
             color: var(--morado-light);
             margin: 40px 0 16px;
         }
         .closing-list { list-style: none; display: grid; gap: 2px; margin-bottom: 36px; }
         .closing-list li {
             background: rgba(255,255,255,0.06);
-            border-left: 3px solid var(--magenta);
+            border-left: 1px solid var(--borde);
             padding: 14px 20px;
             font-family: var(--ff-d);
             font-size: 15px;
@@ -371,7 +371,7 @@
             text-wrap: balance;
             font-style: normal;
         }
-        .closing-q em { font-style: italic; color: var(--amarillo); }
+        .closing-q em { font-style: normal; color: var(--amarillo); }
         .cta-btn {
             display: inline-flex;
             align-items: center;
@@ -403,7 +403,7 @@
         .site-footer .foot-main { color: var(--gris-niebla); margin-bottom: 12px; }
         .site-footer .foot-note {
             font-family: var(--ff-b);
-            font-style: italic;
+            font-style: normal;
             font-size: 11.5px;
             color: var(--gris-humo);
             max-width: 680px;
@@ -429,13 +429,13 @@
 <link rel="canonical" href="https://www.brandtorevenue.agency/B2R_Marketing_Diagnosis_Panama_2026.html">
 <script src="config.js?v=1"></script>
 <script src="b2r.js?v=3" defer></script>
-<link rel="stylesheet" href="b2r-shell.css?v=1">
+<link rel="stylesheet" href="b2r-shell.css?v=2">
 <style>
         /* ===== Componentes de manifiestos ===== */
         .b2r-list { list-style: none; display: grid; gap: 2px; margin: 22px 0; }
         .b2r-list li {
             background: var(--lila);
-            border-left: 3px solid var(--morado);
+            border-left: 1px solid var(--borde);
             padding: 14px 20px;
             font-size: 15px;
             line-height: 1.65;
@@ -452,12 +452,12 @@
             margin-top: 9px;
         }
         .b2r-list li strong { font-weight: 700; color: var(--morado); }
-        .b2r-list li em { font-style: italic; }
+        .b2r-list li em { font-style: normal; }
 
         .formula {
             background: white;
             border: 1px solid var(--borde);
-            border-left: 4px solid var(--morado);
+            border-left: 1px solid var(--borde);
             padding: 30px 32px;
             margin: 28px 0;
             display: flex;
@@ -467,11 +467,11 @@
             font-family: var(--ff-d);
         }
         .formula-k {
-            font-size: 10px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase;
+            font-size: 10px; font-weight: 700; letter-spacing: 0; text-transform: none;
             color: var(--gris-niebla); width: 100%; margin-bottom: 2px;
         }
         .formula-lhs { font-size: 22px; font-weight: 700; color: var(--morado); white-space: nowrap; }
-        .formula-eq { font-size: 22px; font-weight: 300; color: var(--gris-humo); }
+        .formula-eq { font-size: 22px; font-weight: 400; color: var(--gris-humo); }
         .formula-frac { display: inline-flex; flex-direction: column; text-align: center; min-width: 0; flex: 1 1 260px; }
         .formula-num, .formula-den { font-size: 15px; font-weight: 600; color: var(--negro); line-height: 1.4; padding: 6px 4px; }
         .formula-num { border-bottom: 2px solid var(--morado); }
@@ -480,22 +480,22 @@
             display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-top: 72px;
         }
         .series-nav a {
-            background: var(--lila); border-left: 3px solid var(--morado);
+            background: var(--lila); border-left: 1px solid var(--borde);
             padding: 20px 24px; text-decoration: none; transition: background .2s ease;
         }
         .series-nav a:hover { background: #EAE4F6; }
-        .series-nav a.next { text-align: right; border-left: none; border-right: 3px solid var(--magenta); grid-column: 2; }
-        .series-k { font-family: var(--ff-d); font-size: 10px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--gris-niebla); margin-bottom: 6px; }
+        .series-nav a.next { text-align: right; border-left: none; border-right: 1px solid var(--borde); grid-column: 2; }
+        .series-k { font-family: var(--ff-d); font-size: 10px; font-weight: 700; letter-spacing: 0; text-transform: none; color: var(--gris-niebla); margin-bottom: 6px; }
         .series-v { font-family: var(--ff-d); font-size: 15px; font-weight: 600; color: var(--negro); line-height: 1.35; }
 
         h3.factor-title { margin: 0; }
         .factor-head:last-child { margin-bottom: 0; }
         .author-box {
             display: grid; grid-template-columns: 72px 1fr; gap: 20px; align-items: start;
-            margin-top: 56px; padding: 28px 30px; background: var(--lila); border-left: 4px solid var(--morado);
+            margin-top: 56px; padding: 28px 30px; background: var(--lila); border-left: 1px solid var(--borde);
         }
         .author-box img { width: 72px; height: 72px; border-radius: 50%; object-fit: cover; }
-        .author-k { font-family: var(--ff-d); font-size: 10px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--gris-niebla); margin-bottom: 4px; }
+        .author-k { font-family: var(--ff-d); font-size: 10px; font-weight: 700; letter-spacing: 0; text-transform: none; color: var(--gris-niebla); margin-bottom: 4px; }
         .author-name { font-family: var(--ff-d); font-size: 17px; font-weight: 700; color: var(--negro); margin-bottom: 6px; }
         .author-name a { color: inherit; text-decoration: none; }
         .author-bio { font-size: 14.5px; line-height: 1.7; color: var(--gris-humo); }
@@ -503,11 +503,11 @@
         .author-links { margin-top: 10px; font-family: var(--ff-d); font-size: 12.5px; font-weight: 600; display: flex; flex-wrap: wrap; gap: 6px 16px; }
         .author-links a { color: var(--morado); text-decoration: none; }
         .related { margin-top: 56px; }
-        .related-k { font-family: var(--ff-d); font-size: 10px; font-weight: 700; letter-spacing: .25em; text-transform: uppercase; color: var(--morado); margin-bottom: 14px; }
+        .related-k { font-family: var(--ff-d); font-size: 10px; font-weight: 700; letter-spacing: 0; text-transform: none; color: var(--morado); margin-bottom: 14px; }
         .related ul { list-style: none; display: grid; gap: 2px; }
         .related a { display: block; padding: 16px 20px; border: 1px solid var(--borde); text-decoration: none; font-family: var(--ff-d); font-weight: 600; font-size: 15px; color: var(--negro); transition: background .2s ease; }
         .related a:hover { background: var(--lila); }
-        .related a span { display: block; font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--gris-niebla); margin-bottom: 4px; }
+        .related a span { display: block; font-size: 11px; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--gris-niebla); margin-bottom: 4px; }
         @media (max-width: 768px) { .author-box { grid-template-columns: 1fr; } }
         .signature {
             display: flex; align-items: center; gap: 12px; margin-top: 56px; padding-top: 28px;
@@ -665,10 +665,10 @@
     <!-- PORTADA -->
     <div class="cover">
         <div class="cover-inner">
-            <div class="cover-eyebrow">Informe de Mercado · Marketing en Panamá</div>
             <h1 class="cover-title">La Transición Global del Marketing y su Impacto Estructural en Panamá</h1>
             <p class="cover-subtitle">Análisis de tendencias internacionales y rezagos estructurales del mercado panameño.</p>
             <div class="cover-meta">
+                <div class="meta-item"><div class="meta-k">Tema</div><div class="meta-v">Marketing en Panamá</div></div>
                 <div class="meta-item">
                     <div class="meta-k">Formato</div>
                     <div class="meta-v">Informe de mercado</div>
@@ -690,7 +690,6 @@
 
         <!-- INTRO EJECUTIVA -->
         <div class="section-block">
-            <div class="section-label">Introducción Ejecutiva</div>
             <p class="section-body lead">El marketing global está experimentando una reconfiguración estructural sin precedentes. Lo que antes se gestionaba como un departamento enfocado en la comunicación y la estética, hoy se está transformando en una disciplina de ingeniería de negocios, impulsada por arquitectura de datos, automatización y modelos rigurosos de rendimiento financiero.</p>
             <p class="section-body">Este informe analiza el panorama internacional de esta transformación y aterriza de manera específica en la realidad de Panamá, examinando tanto las dinámicas globales como los rezagos estructurales locales.</p>
         </div>
@@ -699,7 +698,6 @@
 
         <!-- SECCIÓN 1 -->
         <div class="section-block">
-            <div class="section-label">01 — Panorama Mundial</div>
             <h2 class="section-title">La Era de la Ingeniería de Marketing</h2>
 
             <p class="section-body">A nivel global, el marketing ha dejado de ser una serie de campañas aisladas para convertirse en un sistema operativo continuo. Esta evolución está impulsada por presiones económicas, regulatorias y tecnológicas claramente documentadas.</p>
@@ -786,7 +784,6 @@
 
         <!-- SECCIÓN 2 -->
         <div class="section-block">
-            <div class="section-label">02 — La Realidad en Panamá</div>
             <h2 class="section-title">Diagnóstico Estructural</h2>
 
             <p class="section-body">Al analizar el mercado panameño de manera objetiva, es evidente que el país se encuentra en una etapa de maduración intermedia, con talento humano competente pero bajo un marco estratégico rezagado respecto a estándares globales.</p>
@@ -822,7 +819,6 @@
 
         <!-- SECCIÓN 3 -->
         <div class="section-block">
-            <div class="section-label">03 — Matriz de Transición</div>
             <h2 class="section-title">Evolución Observable en Panamá</h2>
 
             <p class="section-body">El mercado panameño se encuentra en un punto donde las presiones financieras y tecnológicas están forzando cambios estructurales. La siguiente matriz muestra el viaje desde la ortodoxia tradicional hacia estándares globales:</p>
@@ -887,7 +883,6 @@
     <!-- CIERRE / CONCLUSIÓN -->
     <div class="closing">
         <div class="closing-inner">
-            <div class="closing-eyebrow">04 — Conclusión · Evaluación Objetiva</div>
             <p class="closing-body">El marketing en Panamá no sufre de falta de talento intelectual en agencias o profesionales. Sufre de una <strong>sofisticación desigual de la demanda corporativa</strong> y de una estructura de incentivos corporativos que penaliza la experimentación.</p>
             <p class="closing-body">La transformación no es teórica; es una necesidad de supervivencia empresarial en una economía que se sofistica más rápido que su infraestructura de marketing.</p>
 

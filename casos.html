@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="b2r.css?v=3">
+<link rel="stylesheet" href="b2r.css?v=10">
 <script>document.documentElement.classList.add("js");</script>
 <script src="config.js?v=1"></script>
 <script src="b2r.js?v=3" defer></script>
@@ -42,7 +42,7 @@
   @keyframes tick { to { transform: translateX(-50%); } }
 
   /* Filtro */
-  .filter-bar { position: sticky; top: 72px; z-index: 20; background: rgba(253,252,255,.92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); padding: 14px 0; }
+  .filter-bar { position: sticky; top: 72px; z-index: 20; background: rgba(253,252,255,.92); padding: 14px 0; }
   .filter { display: inline-flex; gap: 6px; background: var(--lila); border: 1px solid var(--borde); border-radius: 999px; padding: 4px; position: relative; }
   .filter button { position: relative; z-index: 1; border: 0; background: none; cursor: pointer; min-height: 42px; padding: 8px 16px; border-radius: 999px; font-family: var(--display); font-weight: 600; font-size: 14px; color: var(--gris-humo); display: inline-flex; align-items: center; gap: 8px; transition: color .3s; }
   .filter button sup { font-size: 11px; font-weight: 700; color: var(--magenta-accion); top: 0; transition: color .3s; }
@@ -60,11 +60,12 @@
 
   /* ---------- Caso grande ---------- */
   .big { position: relative; display: grid; gap: 28px; background: var(--morado-abismo); color: #fff; border-radius: 32px; padding: 32px 24px; text-decoration: none; overflow: hidden; isolation: isolate; }
-  .big::before { content: ""; position: absolute; width: 520px; height: 520px; right: -180px; top: -200px; border-radius: 50%; background: radial-gradient(circle, rgba(92,56,164,.9), rgba(46,28,82,0) 70%); z-index: -1; transition: transform .8s var(--ease); }
+  .big::before { display: none; content: ""; position: absolute; width: 520px; height: 520px; right: -180px; top: -200px; border-radius: 50%; background: radial-gradient(circle, rgba(92,56,164,.9), rgba(46,28,82,0) 70%); z-index: -1; transition: transform .8s var(--ease); }
   .big:hover::before { transform: translate(-40px, 40px) scale(1.1); }
   .big .tagline { display: flex; flex-wrap: wrap; gap: 8px; }
-  .chip { font-family: var(--display); font-weight: 600; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; padding: 7px 12px; border-radius: 999px; border: 1px solid rgba(185,168,220,.4); color: var(--morado-niebla); }
-  .chip.solid { background: var(--amarillo); border-color: var(--amarillo); color: var(--negro); }
+  .chip { font-family: var(--display); font-weight: 600; font-size: 12px; letter-spacing: 0; text-transform: none; padding: 0; border: 0; color: var(--morado-niebla); }
+  .chip.solid { color: inherit; }
+  .chip + .chip::before { content: "·"; margin-right: 8px; opacity: .6; }
   .big h3 { font-size: clamp(36px, 6vw, 68px); line-height: .98; letter-spacing: -0.045em; margin: 18px 0 14px; }
   .big h3 em { font-style: normal; color: var(--morado-niebla); display: block; font-size: .5em; letter-spacing: -0.02em; line-height: 1.15; margin-top: 10px; }
   .big p { color: var(--morado-niebla); font-size: 17px; max-width: 30em; margin: 0; }
@@ -157,7 +158,7 @@
   .read > div { border-radius: 18px; padding: 20px; }
   .read .yes { background: #fff; border: 1px solid var(--morado); }
   .read .next { background: var(--lila); }
-  .read b { display: block; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; margin-bottom: 8px; }
+  .read b { display: block; font-size: 12px; font-weight: 700; letter-spacing: 0; text-transform: none; margin-bottom: 8px; }
   .read .yes b { color: var(--magenta-accion); }
   .read .next b { color: var(--gris-humo); }
   .read p { margin: 0; font-family: var(--display); font-weight: 500; font-size: 18px; line-height: 1.4; letter-spacing: -0.01em; }
@@ -170,7 +171,7 @@
   .ratios span { font-size: 13px; color: var(--gris-humo); line-height: 1.35; display: block; }
   .layers { display: grid; gap: 12px; margin-top: 6px; }
   .layer { border-radius: 18px; padding: 20px; border: 1px solid var(--borde); background: #fff; }
-  .layer em { display: inline-block; font-style: normal; font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; padding: 5px 10px; border-radius: 999px; margin-bottom: 12px; }
+  .layer em { display: inline-block; font-style: normal; font-size: 11px; font-weight: 700; letter-spacing: 0; text-transform: none; padding: 5px 10px; border-radius: 999px; margin-bottom: 12px; }
   .layer.ok { border-color: var(--morado); }
   .layer.ok em { background: var(--morado); color: #fff; }
   .layer.mid em { background: var(--amarillo); color: var(--negro); }
@@ -179,12 +180,13 @@
   .layer b { display: block; font-family: var(--display); font-weight: 600; font-size: 20px; letter-spacing: -0.02em; margin-bottom: 6px; }
   .layer p { margin: 0; font-size: 15px; color: var(--gris-humo); line-height: 1.5; }
   .reco { margin-top: 16px; background: var(--morado-abismo); color: #fff; border-radius: 18px; padding: 22px; }
-  .reco b { display: block; font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--amarillo); margin-bottom: 8px; }
+  .reco b { display: block; font-size: 12px; font-weight: 700; letter-spacing: 0; text-transform: none; color: var(--amarillo); margin-bottom: 8px; }
   .reco p { margin: 0; font-family: var(--display); font-weight: 500; font-size: 18px; line-height: 1.4; letter-spacing: -0.01em; color: #fff; }
   @media (min-width: 720px) { .layers { grid-template-columns: repeat(3, 1fr); } .reco { padding: 26px 28px; } }
 
   .cond { list-style: none; padding: 0; margin: 18px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
-  .cond li { font-size: 14px; color: var(--gris-humo); background: var(--lila); border-radius: 999px; padding: 7px 14px; }
+  .layer em { padding: 0 !important; background: none !important; border-radius: 0 !important; font-size: 13px !important; }
+  .cond li { font-size: 14px; color: var(--gris-humo); background: none; padding: 0; }
   .cond b { font-family: var(--display); font-weight: 600; color: var(--negro); margin-right: 4px; }
   /* Próximos */
   .soon { border: 1px dashed var(--borde); border-radius: 22px; padding: 22px; display: flex; align-items: center; gap: 14px; color: var(--gris-humo); font-size: 15px; margin-top: 16px; }
@@ -250,7 +252,6 @@
   <!-- HERO -->
   <section class="c-hero hero" aria-labelledby="c-title">
     <div class="wrap">
-      <p class="label">Casos</p>
       <h1 id="c-title">Resultados, <em>con números.</em></h1>
       <p class="sub">Casos completos y microcasos. Desde un negocio que cambió de modelo hasta un contenido que llegó a 10 veces más personas que sus seguidores.</p>
     </div>

@@ -21,7 +21,7 @@
 
 /* ---------- Header ---------- */
 .b2r-hd, .b2r-hd * , .b2r-ft, .b2r-ft * { box-sizing: border-box; }
-.b2r-hd { position: sticky; top: 0; z-index: 60; background: rgba(253, 252, 255, .88); backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); border-bottom: 1px solid var(--b2r-borde); font-family: var(--b2r-body); }
+.b2r-hd { position: sticky; top: 0; z-index: 60; background: #FDFCFF; border-bottom: 1px solid var(--b2r-borde); font-family: var(--b2r-body); }
 .b2r-hd-in { max-width: 1240px; margin: 0 auto; padding: 0 20px; min-height: 72px; display: flex; align-items: center; justify-content: space-between; }
 .b2r-logo { font-family: var(--b2r-display); font-weight: 700; font-size: 15px; line-height: .95; letter-spacing: -0.02em; color: var(--b2r-negro) !important; text-decoration: none !important; display: block; }
 .b2r-logo span { display: block; }
@@ -41,11 +41,11 @@ footer.b2r-ft { background: var(--b2r-blanco); color: var(--b2r-negro); padding:
 .b2r-ft-grid { display: grid; gap: 24px; border-top: 1px solid var(--b2r-borde); padding-top: 40px; }
 .b2r-ft-brand { font-family: var(--b2r-display); font-weight: 700; font-size: 18px; margin: 0 0 6px; color: var(--b2r-negro); line-height: 1.3; }
 .b2r-ft-tag { font-size: 15px; color: var(--b2r-gris); margin: 0; line-height: 1.5; }
-.b2r-ft-label { font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--b2r-gris); margin: 0 0 2px; line-height: 1.5; }
+.b2r-ft-label { font-size: 12px; font-weight: 700; letter-spacing: 0; text-transform: none; color: var(--b2r-gris); margin: 0 0 2px; line-height: 1.5; }
 .b2r-ft a { display: inline-block; padding: 8px 0; font-family: var(--b2r-display); font-weight: 500; font-size: 16px; color: var(--b2r-negro); text-decoration: none; line-height: 1.4; border: 0; }
 .b2r-ft a:hover { text-decoration: underline; text-decoration-color: var(--b2r-amarillo); text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .b2r-ft-bottom { margin-top: 36px; padding-top: 20px; border-top: 1px solid var(--b2r-borde); display: flex; flex-direction: column; gap: 6px; font-size: 13px; color: var(--b2r-gris); line-height: 1.5; }
-.b2r-note { max-width: 760px; margin: 0 auto; padding: 32px 20px 0; font-size: 13px; line-height: 1.6; color: var(--b2r-gris); font-style: italic; font-family: var(--b2r-body); }
+.b2r-note { max-width: 760px; margin: 0 auto; padding: 32px 20px 0; font-size: 13px; line-height: 1.6; color: var(--b2r-gris); font-style: normal; font-family: var(--b2r-body); }
 
 /* ---------- Botones dentro del contenido ---------- */
 .cta-btn:not(#b2r) {
@@ -86,3 +86,8 @@ footer.b2r-ft { background: var(--b2r-blanco); color: var(--b2r-negro); padding:
   .b2r-hd #nav-menu a.b2r-ulink { margin: 0 0 0 10px; color: var(--b2r-negro); padding: 8px 0 2px; border-bottom: 2px solid var(--b2r-amarillo); }
   .b2r-hd #nav-menu a[aria-current="page"] { color: var(--b2r-negro); }
 }
+
+/* Sin rastros de plantilla IA (dic 2026): cero cursivas y etiquetas legibles */
+em, i, cite, address { font-style: normal !important; }
+.meta-k, .formula-k, .series-k, .author-k, .related-k, .related span, .b2r-ft-label { font-size: 13px !important; letter-spacing: 0 !important; text-transform: none !important; }
+.callout { border-left: 0 !important; }
