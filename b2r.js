@@ -52,6 +52,7 @@
 
   function track(name, data) {
     data = data || {};
+    window.dataLayer.push(Object.assign({ event: name }, data || {}));
     if (C.GA4_ID) gtag("event", name, data);
     if (C.META_PIXEL_ID && window.fbq) {
       if (META_STD[name]) window.fbq("track", META_STD[name], data);

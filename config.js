@@ -6,6 +6,8 @@
    y el sitio sigue funcionando normal.
    ========================================================= */
 window.B2R_CONFIG = {
+  // Google Tag Manager (instalado directo en el <head> de cada página): GTM-PJXLSW78
+  // GA4 se configura dentro de GTM; deja GA4_ID vacío para no contar doble.
   // Google Analytics 4 → Admin → Flujos de datos → "ID de medición" (ej: "G-ABC123XYZ")
   GA4_ID: "",
 
