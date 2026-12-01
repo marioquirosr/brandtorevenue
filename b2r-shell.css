@@ -91,3 +91,7 @@ footer.b2r-ft { background: var(--b2r-blanco); color: var(--b2r-negro); padding:
 em, i, cite, address { font-style: normal !important; }
 .meta-k, .formula-k, .series-k, .author-k, .related-k, .related span, .b2r-ft-label { font-size: 13px !important; letter-spacing: 0 !important; text-transform: none !important; }
 .callout { border-left: 0 !important; }
+/* Logo horizontal en el header */
+.b2r-logo { margin-right: 32px; flex-shrink: 0; }
+.b2r-logo img { display: block; height: 18px; width: auto; }
+@media (max-width: 600px) { .b2r-logo img { height: 17px; } }

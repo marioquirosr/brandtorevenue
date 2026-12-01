@@ -589,3 +589,7 @@ em, i, cite, address { font-style: normal; }
 .edge-main { font-family: var(--body); font-size: 17px; font-weight: 600; letter-spacing: 0; line-height: 1.5; color: var(--negro); }
 .edge-sub { font-size: 17px; line-height: 1.5; color: var(--gris-humo); }
 #enfoque { padding-top: 56px; }
+/* Logo horizontal en el header */
+.logo { margin-right: 32px; flex-shrink: 0; }
+.logo img { display: block; height: 18px; width: auto; }
+@media (max-width: 600px) { .logo img { height: 17px; } }
