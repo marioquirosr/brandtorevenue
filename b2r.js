@@ -81,11 +81,35 @@
     });
   }
 
+  /* ---------- Envío de leads a Google Forms (guarda en el Sheet "Leads B2R") ---------- */
+  function pairs(obj, keys) {
+    return keys.filter(function (k) { return obj[k] !== undefined && obj[k] !== null && obj[k] !== ""; })
+      .map(function (k) { return k + ": " + obj[k]; }).join(" · ");
+  }
+  function sendToGoogleForm(p) {
+    var F = C.LEAD_FORM_FIELDS;
+    var lt = p.last_touch || {}, ft = p.first_touch || {};
+    var origen = ["pagina: " + (p.pagina || "")];
+    var last = pairs(lt, UTM_KEYS), first = pairs(ft, UTM_KEYS);
+    if (last) origen.push("ultimo toque → " + last);
+    if (first && first !== last) origen.push("primer toque → " + first);
+    if (document.referrer) origen.push("referrer: " + document.referrer);
+    var body = new URLSearchParams();
+    body.append(F.formulario, p.formulario || "");
+    body.append(F.nombre, p.nombre || "");
+    body.append(F.email, p.email || "");
+    body.append(F.detalle, pairs(p, ["rol", "segmento", "test", "puntos", "nivel", "modelo", "producto"]));
+    body.append(F.origen, origen.join(" | "));
+    return fetch(C.LEAD_ENDPOINT, { method: "POST", mode: "no-cors", body: body })
+      .then(function () { return true; }).catch(function () { return false; });
+  }
+
   /* ---------- Envío de leads ---------- */
   function sendLead(payload) {
     payload = Object.assign({ pagina: location.pathname, fecha: new Date().toISOString() }, payload, attribution());
     track("lead", { form: payload.formulario || "", nivel: payload.nivel || "", segmento: payload.segmento || "" });
     if (!C.LEAD_ENDPOINT) return Promise.resolve(false);
+    if (C.LEAD_FORM_FIELDS) return sendToGoogleForm(payload);
     return fetch(C.LEAD_ENDPOINT, {
       method: "POST",
       headers: { "Content-Type": "application/json", "Accept": "application/json" },

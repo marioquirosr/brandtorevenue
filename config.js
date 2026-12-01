@@ -14,8 +14,18 @@ window.B2R_CONFIG = {
   // Meta Business Manager → Administrador de eventos → ID del píxel (ej: "123456789012345")
   META_PIXEL_ID: "",
 
-  // Endpoint que recibe los leads del playbook y del test (ej: Formspree "https://formspree.io/f/abcdwxyz")
-  LEAD_ENDPOINT: "",
+  // Endpoint que recibe los leads del playbook y del test: Google Form "Leads B2R - Web" (cuenta brandtorevenue@gmail.com)
+  LEAD_ENDPOINT: "https://docs.google.com/forms/d/e/1FAIpQLSfV2odUiorGRiTn8Ck4VB_J0yGlex-05yKSPDv01uJQNa3Z8w/formResponse",
+
+  // Campos del Google Form "Leads B2R - Web" (las respuestas caen en el Sheet "Leads B2R").
+  // Si se cambia el formulario, actualizar estos IDs (entry.XXXX).
+  LEAD_FORM_FIELDS: {
+    formulario: "entry.1614177071",
+    nombre: "entry.1970316287",
+    email: "entry.1829264876",
+    detalle: "entry.1874372934",
+    origen: "entry.763424387"
+  },
 
   // Agenda del diagnóstico gratis de 30 minutos
   CALENDLY: "https://calendly.com/brandtorevenue-ldsl/30min",
