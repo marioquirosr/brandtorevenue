@@ -36,7 +36,7 @@
     gtag("js", new Date());
     gtag("config", C.GA4_ID);
   }
-  if (C.META_PIXEL_ID) {
+  if (C.META_PIXEL_ID && window.B2R_CONSENT === "granted") {
     /* Código base oficial del Meta Pixel */
     !function (f, b, e, v, n, t, s) {
       if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments); };

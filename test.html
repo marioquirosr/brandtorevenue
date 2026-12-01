@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<script src="consent.js?v=1"></script>
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -30,9 +31,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Poppins:wght@500;600;700;800&display=swap">
-<link rel="stylesheet" href="b2r.css?v=13">
+<link rel="stylesheet" href="b2r.css?v=14">
 <script src="config.js?v=2"></script>
-<script src="b2r.js?v=5" defer></script>
+<script src="b2r.js?v=6" defer></script>
 <style>
   body { background: var(--lila); }
   .quiz-wrap { max-width: 640px; margin: 0 auto; padding: 32px var(--gutter) 64px; }
@@ -261,7 +262,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       '<div class="field"><label for="t-email">Correo</label><input id="t-email" name="email" type="email" autocomplete="email" required value="' + esc(S.email) + '"></div>' +
       '<div class="hp" aria-hidden="true"><label for="t-web">No llenar</label><input id="t-web" name="website" type="text" tabindex="-1" autocomplete="off"></div>' +
       '<button class="btn btn-primary btn-block" type="submit">Ver mi resultado</button>' +
-      '<p class="privacy">Usamos tus datos solo para tu diagnóstico y contenido de Brand to Revenue.</p>' +
+      '<p class="privacy">Usamos tus datos solo para tu diagnóstico y contenido de Brand to Revenue. <a href="privacidad.html" target="_blank">Política de privacidad</a>.</p>' +
       '</form>' +
       '<button class="back" type="button" id="back">← Anterior</button>';
     var form = document.getElementById("contact");

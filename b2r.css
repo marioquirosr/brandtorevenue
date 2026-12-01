@@ -593,3 +593,6 @@ em, i, cite, address { font-style: normal; }
 .logo { margin-right: 32px; flex-shrink: 0; }
 .logo img { display: block; height: 18px; width: auto; }
 @media (max-width: 600px) { .logo img { height: 17px; } }
+
+/* Enlaces legales del footer */
+.foot-bottom a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }

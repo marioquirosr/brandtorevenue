@@ -95,3 +95,6 @@ em, i, cite, address { font-style: normal !important; }
 .b2r-logo { margin-right: 32px; flex-shrink: 0; }
 .b2r-logo img { display: block; height: 18px; width: auto; }
 @media (max-width: 600px) { .b2r-logo img { height: 17px; } }
+
+/* Enlaces legales del footer */
+.b2r-ft-bottom a { color: inherit !important; text-decoration: underline !important; text-underline-offset: 3px; }
