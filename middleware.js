@@ -4,7 +4,7 @@
 // o reemplaza su hash por sha256(salt + CÓDIGO_EN_MAYÚSCULAS).
 
 export const config = {
-  matcher: ['/lynk-co', '/lynk-co/:path*', '/dinamico-bss', '/dinamico-bss/:path*'],
+  matcher: ['/lynk-co', '/lynk-co/:path*', '/dinamico-bss', '/dinamico-bss/:path*', '/teatro-escondido', '/teatro-escondido/:path*'],
 };
 
 const SECTIONS = {
@@ -21,6 +21,13 @@ const SECTIONS = {
     hash: '83ff56c4f7593b38c080d2d6f68d95505148af5c03136afe65e5ce6b786dd0eb',
     env: 'DINAMICO_ACCESS_CODE',
     text: 'Este documento es confidencial. Ingresa el código de acceso que te compartimos.',
+  },
+  '/teatro-escondido': {
+    cookie: 'b2r_teatro_access',
+    salt: 'b2r-teatro::',
+    hash: '1ed6637683dd064256476304f4b00e58ffb3f9bbbd23efbe8839caa7b11a021d',
+    env: 'TEATRO_ACCESS_CODE',
+    text: 'Este bosquejo es privado. Ingresa el código de acceso que te compartimos.',
   },
 };
 
