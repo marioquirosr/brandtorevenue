@@ -60,9 +60,9 @@
     }
   }
 
-  /* ---------- Links a Calendly con UTMs ---------- */
+  /* ---------- Links a Cal.com (agenda) con UTMs ---------- */
   function calendlyUrl(content, extra) {
-    var u = new URL(C.CALENDLY || "https://calendly.com/brandtorevenue-ldsl/30min");
+    var u = new URL(C.CALENDLY || "https://cal.com/brand-to-revenue-woz9li/30min");
     var last = store("b2r_last_touch") || {};
     var page = (location.pathname.replace(/\/$/, "").split("/").pop() || "home").replace(".html", "") || "home";
     u.searchParams.set("utm_source", last.utm_source || "web");
@@ -74,7 +74,7 @@
   }
 
   function decorateLinks(root) {
-    (root || document).querySelectorAll('a[href*="calendly.com"]').forEach(function (a) {
+    (root || document).querySelectorAll('a[href*="cal.com/"]').forEach(function (a) {
       if (a.dataset.b2rDone) return;
       a.href = calendlyUrl(a.dataset.cta || "cta");
       a.dataset.b2rDone = "1";
@@ -122,7 +122,7 @@
     var a = e.target.closest ? e.target.closest("a, button") : null;
     if (!a) return;
     var href = a.getAttribute("href") || "";
-    if (href.indexOf("calendly.com") > -1) track("schedule_click", { cta: a.dataset.cta || "cta" });
+    if (href.indexOf("cal.com/") > -1) track("schedule_click", { cta: a.dataset.cta || "cta" });
     else if (href.indexOf("wa.me") > -1 || href.indexOf("wa.link") > -1) track("whatsapp_click", { cta: a.dataset.cta || "whatsapp" });
     else if (href.indexOf("test.html") > -1) track("test_cta_click", { cta: a.dataset.cta || "test" });
   });

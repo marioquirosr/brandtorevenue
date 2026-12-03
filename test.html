@@ -32,8 +32,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Poppins:wght@500;600;700;800&display=swap">
 <link rel="stylesheet" href="b2r.css?v=14">
-<script src="config.js?v=2"></script>
-<script src="b2r.js?v=6" defer></script>
+<script src="config.js?v=3"></script>
+<script src="b2r.js?v=7" defer></script>
 <style>
   body { background: var(--lila); }
   .quiz-wrap { max-width: 640px; margin: 0 auto; padding: 32px var(--gutter) 64px; }
@@ -93,7 +93,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <main class="quiz-wrap" id="quiz">
   <div class="quiz-card" id="card" aria-live="polite"></div>
-  <noscript><p>Este test necesita JavaScript. También puedes <a href="https://calendly.com/brandtorevenue-ldsl/30min">agendar directo tu diagnóstico gratis</a>.</p></noscript>
+  <noscript><p>Este test necesita JavaScript. También puedes <a href="https://cal.com/brand-to-revenue-woz9li/30min">agendar directo tu diagnóstico gratis</a>.</p></noscript>
 </main>
 
 <script>
@@ -299,7 +299,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   function renderResult() {
     var r = compute(), t = S.segment.test;
-    var cal = window.B2R ? window.B2R.calendlyUrl("test-nivel-" + t + r.level.n, { name: S.nombre, email: S.email }) : "https://calendly.com/brandtorevenue-ldsl/30min";
+    var cal = window.B2R ? window.B2R.calendlyUrl("test-nivel-" + t + r.level.n, { name: S.nombre, email: S.email }) : "https://cal.com/brand-to-revenue-woz9li/30min";
     var meter = [1, 2, 3].map(function (n) { return '<span class="' + (n <= r.level.n ? "on" : "") + '"></span>'; }).join("");
     var labels = LEVEL_NAMES[t].map(function (l) { return '<span>' + l + '</span>'; }).join("");
     card.innerHTML =

@@ -28,7 +28,7 @@ window.B2R_CONFIG = {
   },
 
   // Agenda del diagnóstico gratis de 30 minutos
-  CALENDLY: "https://calendly.com/brandtorevenue-ldsl/30min",
+  CALENDLY: "https://cal.com/brand-to-revenue-woz9li/30min",
 
   // WhatsApp sin "+" ni espacios
   WHATSAPP: "50762440096",
